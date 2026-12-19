@@ -1,0 +1,63 @@
+{
+  "savedAt": 1797696341963,
+  "data": {
+    "season": 2026,
+    "count": 18,
+    "data": [
+      {
+        "name": "Angers"
+      },
+      {
+        "name": "Auxerre"
+      },
+      {
+        "name": "Brest"
+      },
+      {
+        "name": "Le Havre"
+      },
+      {
+        "name": "Le Mans"
+      },
+      {
+        "name": "Lens"
+      },
+      {
+        "name": "Lille"
+      },
+      {
+        "name": "Lorient"
+      },
+      {
+        "name": "Lyon"
+      },
+      {
+        "name": "Marseille"
+      },
+      {
+        "name": "Monaco"
+      },
+      {
+        "name": "Nice"
+      },
+      {
+        "name": "Paris FC"
+      },
+      {
+        "name": "Paris SG"
+      },
+      {
+        "name": "Rennes"
+      },
+      {
+        "name": "Strasbourg"
+      },
+      {
+        "name": "Toulouse"
+      },
+      {
+        "name": "Troyes"
+      }
+    ]
+  }
+}

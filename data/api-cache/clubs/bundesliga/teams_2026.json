@@ -1,0 +1,63 @@
+{
+  "savedAt": 1797696341723,
+  "data": {
+    "season": 2026,
+    "count": 18,
+    "data": [
+      {
+        "name": "1. FC Köln"
+      },
+      {
+        "name": "Bayer Leverkusen"
+      },
+      {
+        "name": "Bayern Munich"
+      },
+      {
+        "name": "Borussia Dortmund"
+      },
+      {
+        "name": "Borussia Mönchengladbach"
+      },
+      {
+        "name": "Eintracht Frankfurt"
+      },
+      {
+        "name": "FC Augsburg"
+      },
+      {
+        "name": "Hamburger SV"
+      },
+      {
+        "name": "Mainz 05"
+      },
+      {
+        "name": "RB Leipzig"
+      },
+      {
+        "name": "SC Freiburg"
+      },
+      {
+        "name": "SC Paderborn"
+      },
+      {
+        "name": "Schalke 04"
+      },
+      {
+        "name": "SV Elversberg"
+      },
+      {
+        "name": "TSG Hoffenheim"
+      },
+      {
+        "name": "Union Berlin"
+      },
+      {
+        "name": "VfB Stuttgart"
+      },
+      {
+        "name": "Werder Bremen"
+      }
+    ]
+  }
+}

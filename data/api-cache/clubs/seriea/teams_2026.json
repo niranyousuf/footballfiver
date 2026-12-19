@@ -1,0 +1,69 @@
+{
+  "savedAt": 1797696341488,
+  "data": {
+    "season": 2026,
+    "count": 20,
+    "data": [
+      {
+        "name": "AC Milan"
+      },
+      {
+        "name": "Atalanta"
+      },
+      {
+        "name": "Bologna"
+      },
+      {
+        "name": "Cagliari"
+      },
+      {
+        "name": "Como"
+      },
+      {
+        "name": "Fiorentina"
+      },
+      {
+        "name": "Frosinone"
+      },
+      {
+        "name": "Genoa"
+      },
+      {
+        "name": "Inter Milan"
+      },
+      {
+        "name": "Juventus"
+      },
+      {
+        "name": "Lazio"
+      },
+      {
+        "name": "Lecce"
+      },
+      {
+        "name": "Monza"
+      },
+      {
+        "name": "Napoli"
+      },
+      {
+        "name": "Parma"
+      },
+      {
+        "name": "Roma"
+      },
+      {
+        "name": "Sassuolo"
+      },
+      {
+        "name": "Torino"
+      },
+      {
+        "name": "Udinese"
+      },
+      {
+        "name": "Venezia"
+      }
+    ]
+  }
+}

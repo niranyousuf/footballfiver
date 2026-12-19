@@ -1,0 +1,69 @@
+{
+  "savedAt": 1797696341264,
+  "data": {
+    "season": 2026,
+    "count": 20,
+    "data": [
+      {
+        "name": "Alavés"
+      },
+      {
+        "name": "Athletic Bilbao"
+      },
+      {
+        "name": "Atlético Madrid"
+      },
+      {
+        "name": "Barcelona"
+      },
+      {
+        "name": "Celta Vigo"
+      },
+      {
+        "name": "Deportivo A Coruña"
+      },
+      {
+        "name": "Elche"
+      },
+      {
+        "name": "Espanyol"
+      },
+      {
+        "name": "Getafe"
+      },
+      {
+        "name": "Levante"
+      },
+      {
+        "name": "Málaga"
+      },
+      {
+        "name": "Osasuna"
+      },
+      {
+        "name": "Racing Santander"
+      },
+      {
+        "name": "Rayo Vallecano"
+      },
+      {
+        "name": "Real Betis"
+      },
+      {
+        "name": "Real Madrid"
+      },
+      {
+        "name": "Real Sociedad"
+      },
+      {
+        "name": "Sevilla"
+      },
+      {
+        "name": "Valencia"
+      },
+      {
+        "name": "Villarreal"
+      }
+    ]
+  }
+}

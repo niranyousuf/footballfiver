@@ -1,0 +1,69 @@
+{
+  "savedAt": 1797696341043,
+  "data": {
+    "season": 2026,
+    "count": 20,
+    "data": [
+      {
+        "name": "Arsenal"
+      },
+      {
+        "name": "Aston Villa"
+      },
+      {
+        "name": "Bournemouth"
+      },
+      {
+        "name": "Brentford"
+      },
+      {
+        "name": "Brighton & Hove Albion"
+      },
+      {
+        "name": "Chelsea"
+      },
+      {
+        "name": "Coventry City"
+      },
+      {
+        "name": "Crystal Palace"
+      },
+      {
+        "name": "Everton"
+      },
+      {
+        "name": "Fulham"
+      },
+      {
+        "name": "Hull City"
+      },
+      {
+        "name": "Ipswich Town"
+      },
+      {
+        "name": "Leeds United"
+      },
+      {
+        "name": "Liverpool"
+      },
+      {
+        "name": "Manchester City"
+      },
+      {
+        "name": "Manchester United"
+      },
+      {
+        "name": "Newcastle United"
+      },
+      {
+        "name": "Nottingham Forest"
+      },
+      {
+        "name": "Sunderland"
+      },
+      {
+        "name": "Tottenham Hotspur"
+      }
+    ]
+  }
+}
