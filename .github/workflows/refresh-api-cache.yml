@@ -54,8 +54,8 @@ jobs:
 
       - name: Commit and push cache (deploy via Vercel)
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Niran Yousuf"
+          git config user.email "15524452+niranyousuf@users.noreply.github.com"
           git add data/api-cache/clubs data/api-cache/teams data/api-cache/standings data/api-cache/matches
           if git diff --staged --quiet; then
             echo "Cache unchanged — no commit needed."
