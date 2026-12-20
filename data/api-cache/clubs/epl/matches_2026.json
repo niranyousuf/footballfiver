@@ -1,5 +1,5 @@
 {
-  "savedAt": 1797733736646,
+  "savedAt": 1797783793430,
   "data": {
     "season": 2026,
     "count": 380,
@@ -3185,8 +3185,8 @@
         "matchday": 16,
         "homeTeam": "Brentford",
         "awayTeam": "Newcastle United",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 4,
         "venue": "Griffin Park",
         "stadium": "Griffin Park",
         "stadiumId": "griffin-park",
@@ -3196,7 +3196,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-152",
@@ -3206,8 +3206,8 @@
         "matchday": 16,
         "homeTeam": "Bournemouth",
         "awayTeam": "Coventry City",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 1,
         "venue": "Dean Court",
         "stadium": "Dean Court",
         "stadiumId": "dean-court",
@@ -3217,7 +3217,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-153",
@@ -3227,8 +3227,8 @@
         "matchday": 16,
         "homeTeam": "Leeds United",
         "awayTeam": "Fulham",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 3,
+        "awayScore": 0,
         "venue": "Elland Road",
         "stadium": "Elland Road",
         "stadiumId": "elland-road",
@@ -3238,7 +3238,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-154",
@@ -3248,8 +3248,8 @@
         "matchday": 16,
         "homeTeam": "Manchester City",
         "awayTeam": "Hull City",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 1,
         "venue": "Etihad Stadium",
         "stadium": "Etihad Stadium",
         "stadiumId": "manchester-city-of-manchester-stadium",
@@ -3259,7 +3259,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-155",
@@ -3269,8 +3269,8 @@
         "matchday": 16,
         "homeTeam": "Liverpool",
         "awayTeam": "Tottenham Hotspur",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 1,
         "venue": "Anfield",
         "stadium": "Anfield",
         "stadiumId": "liverpool-anfield",
@@ -3280,7 +3280,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-156",
