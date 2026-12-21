@@ -1,5 +1,5 @@
 {
-  "savedAt": 1797821219649,
+  "savedAt": 1797884923986,
   "data": {
     "season": 2026,
     "seasonName": "Bundesliga 2026/27",
@@ -19,6 +19,18 @@
       },
       {
         "position": 2,
+        "team": "SC Freiburg",
+        "played": 14,
+        "won": 9,
+        "drawn": 3,
+        "lost": 2,
+        "goalsFor": 30,
+        "goalsAgainst": 15,
+        "goalDifference": 15,
+        "points": 30
+      },
+      {
+        "position": 3,
         "team": "Borussia Dortmund",
         "played": 14,
         "won": 9,
@@ -30,7 +42,7 @@
         "points": 30
       },
       {
-        "position": 3,
+        "position": 4,
         "team": "Bayern Munich",
         "played": 14,
         "won": 8,
@@ -40,18 +52,6 @@
         "goalsAgainst": 13,
         "goalDifference": 21,
         "points": 29
-      },
-      {
-        "position": 4,
-        "team": "SC Freiburg",
-        "played": 13,
-        "won": 8,
-        "drawn": 3,
-        "lost": 2,
-        "goalsFor": 28,
-        "goalsAgainst": 14,
-        "goalDifference": 14,
-        "points": 27
       },
       {
         "position": 5,
@@ -103,6 +103,18 @@
       },
       {
         "position": 9,
+        "team": "TSG Hoffenheim",
+        "played": 14,
+        "won": 6,
+        "drawn": 1,
+        "lost": 7,
+        "goalsFor": 25,
+        "goalsAgainst": 25,
+        "goalDifference": 0,
+        "points": 19
+      },
+      {
+        "position": 10,
         "team": "Werder Bremen",
         "played": 14,
         "won": 5,
@@ -114,7 +126,7 @@
         "points": 19
       },
       {
-        "position": 10,
+        "position": 11,
         "team": "1. FC Köln",
         "played": 14,
         "won": 4,
@@ -123,18 +135,6 @@
         "goalsFor": 22,
         "goalsAgainst": 20,
         "goalDifference": 2,
-        "points": 17
-      },
-      {
-        "position": 11,
-        "team": "VfB Stuttgart",
-        "played": 13,
-        "won": 5,
-        "drawn": 2,
-        "lost": 6,
-        "goalsFor": 21,
-        "goalsAgainst": 23,
-        "goalDifference": -2,
         "points": 17
       },
       {
@@ -151,6 +151,18 @@
       },
       {
         "position": 13,
+        "team": "VfB Stuttgart",
+        "played": 14,
+        "won": 5,
+        "drawn": 2,
+        "lost": 7,
+        "goalsFor": 22,
+        "goalsAgainst": 25,
+        "goalDifference": -3,
+        "points": 17
+      },
+      {
+        "position": 14,
         "team": "Hamburger SV",
         "played": 14,
         "won": 5,
@@ -160,18 +172,6 @@
         "goalsAgainst": 29,
         "goalDifference": -15,
         "points": 17
-      },
-      {
-        "position": 14,
-        "team": "TSG Hoffenheim",
-        "played": 13,
-        "won": 5,
-        "drawn": 1,
-        "lost": 7,
-        "goalsFor": 20,
-        "goalsAgainst": 24,
-        "goalDifference": -4,
-        "points": 16
       },
       {
         "position": 15,
@@ -188,37 +188,37 @@
       {
         "position": 16,
         "team": "Schalke 04",
-        "played": 13,
-        "won": 2,
+        "played": 14,
+        "won": 3,
         "drawn": 4,
         "lost": 7,
-        "goalsFor": 9,
-        "goalsAgainst": 21,
-        "goalDifference": -12,
-        "points": 10
+        "goalsFor": 11,
+        "goalsAgainst": 22,
+        "goalDifference": -11,
+        "points": 13
       },
       {
         "position": 17,
         "team": "Union Berlin",
-        "played": 13,
+        "played": 14,
         "won": 1,
         "drawn": 4,
-        "lost": 8,
-        "goalsFor": 11,
-        "goalsAgainst": 32,
-        "goalDifference": -21,
+        "lost": 9,
+        "goalsFor": 12,
+        "goalsAgainst": 37,
+        "goalDifference": -25,
         "points": 7
       },
       {
         "position": 18,
         "team": "Borussia Mönchengladbach",
-        "played": 13,
+        "played": 14,
         "won": 1,
         "drawn": 3,
-        "lost": 9,
-        "goalsFor": 18,
-        "goalsAgainst": 34,
-        "goalDifference": -16,
+        "lost": 10,
+        "goalsFor": 19,
+        "goalsAgainst": 36,
+        "goalDifference": -17,
         "points": 6
       }
     ]

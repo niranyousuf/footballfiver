@@ -1,5 +1,5 @@
 {
-  "savedAt": 1797821219107,
+  "savedAt": 1797884923074,
   "data": {
     "season": 2026,
     "count": 380,
@@ -3290,8 +3290,8 @@
         "matchday": 16,
         "homeTeam": "Brighton & Hove Albion",
         "awayTeam": "Ipswich Town",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 4,
+        "awayScore": 0,
         "venue": "Brighton Community Stadium",
         "stadium": "Brighton Community Stadium",
         "stadiumId": "brighton-community-stadium",
@@ -3301,7 +3301,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-157",
@@ -3311,8 +3311,8 @@
         "matchday": 16,
         "homeTeam": "Nottingham Forest",
         "awayTeam": "Everton",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 1,
         "venue": "City Ground",
         "stadium": "City Ground",
         "stadiumId": "nottingham-city-ground",
@@ -3322,7 +3322,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-158",
@@ -3332,8 +3332,8 @@
         "matchday": 16,
         "homeTeam": "Sunderland",
         "awayTeam": "Crystal Palace",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 2,
         "venue": "Stadium of Light",
         "stadium": "Stadium of Light",
         "stadiumId": "stadium-of-light",
@@ -3343,7 +3343,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-159",
@@ -3353,8 +3353,8 @@
         "matchday": 16,
         "homeTeam": "Arsenal",
         "awayTeam": "Manchester United",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 3,
+        "awayScore": 2,
         "venue": "Emirates Stadium",
         "stadium": "Emirates Stadium",
         "stadiumId": "emirates-stadium",
@@ -3364,7 +3364,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-160",
