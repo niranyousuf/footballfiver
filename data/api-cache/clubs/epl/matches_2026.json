@@ -1,5 +1,5 @@
 {
-  "savedAt": 1797913652970,
+  "savedAt": 1797963809719,
   "data": {
     "season": 2026,
     "count": 380,
@@ -3374,8 +3374,8 @@
         "matchday": 16,
         "homeTeam": "Chelsea",
         "awayTeam": "Aston Villa",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 0,
+        "awayScore": 2,
         "venue": "Stamford Bridge",
         "stadium": "Stamford Bridge",
         "stadiumId": "london-stamford-bridge",
@@ -3385,7 +3385,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-161",
