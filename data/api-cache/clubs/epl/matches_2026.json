@@ -1,5 +1,5 @@
 {
-  "savedAt": 1798428599174,
+  "savedAt": 1798494207092,
   "data": {
     "season": 2026,
     "count": 380,
@@ -3542,8 +3542,8 @@
         "matchday": 17,
         "homeTeam": "Coventry City",
         "awayTeam": "Chelsea",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 3,
         "venue": "Coventry Building Society Arena",
         "stadium": "Coventry Building Society Arena",
         "stadiumId": "coventry-building-society-arena",
@@ -3553,7 +3553,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-169",
@@ -3563,8 +3563,8 @@
         "matchday": 17,
         "homeTeam": "Manchester United",
         "awayTeam": "Nottingham Forest",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 0,
         "venue": "Old Trafford",
         "stadium": "Old Trafford",
         "stadiumId": "manchester-old-trafford",
@@ -3574,7 +3574,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-170",
@@ -3584,8 +3584,8 @@
         "matchday": 17,
         "homeTeam": "Crystal Palace",
         "awayTeam": "Arsenal",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 1,
         "venue": "Selhurst Park",
         "stadium": "Selhurst Park",
         "stadiumId": "selhurst-park",
@@ -3595,7 +3595,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-171",
