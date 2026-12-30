@@ -1,5 +1,5 @@
 {
-  "savedAt": 1798602637536,
+  "savedAt": 1798656368655,
   "data": {
     "season": 2026,
     "count": 380,
@@ -3605,8 +3605,8 @@
         "matchday": 18,
         "homeTeam": "Hull City",
         "awayTeam": "Leeds United",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 0,
+        "awayScore": 5,
         "venue": "MKM Stadium",
         "stadium": "MKM Stadium",
         "stadiumId": "mkm-stadium",
@@ -3616,7 +3616,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-172",
@@ -3626,8 +3626,8 @@
         "matchday": 18,
         "homeTeam": "Tottenham Hotspur",
         "awayTeam": "Brighton & Hove Albion",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 1,
         "venue": "Tottenham Hotspur Stadium",
         "stadium": "Tottenham Hotspur Stadium",
         "stadiumId": "london-white-hart-lane",
@@ -3637,7 +3637,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-173",
@@ -3647,8 +3647,8 @@
         "matchday": 18,
         "homeTeam": "Everton",
         "awayTeam": "Manchester City",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 0,
+        "awayScore": 0,
         "venue": "Hill Dickinson Stadium",
         "stadium": "Hill Dickinson Stadium",
         "stadiumId": "hill-dickinson-stadium",
@@ -3658,7 +3658,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-174",
