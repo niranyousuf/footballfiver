@@ -1,5 +1,5 @@
 {
-  "savedAt": 1798689395882,
+  "savedAt": 1798744047048,
   "data": {
     "season": 2026,
     "count": 380,
@@ -3668,8 +3668,8 @@
         "matchday": 18,
         "homeTeam": "Coventry City",
         "awayTeam": "Brentford",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 3,
         "venue": "Coventry Building Society Arena",
         "stadium": "Coventry Building Society Arena",
         "stadiumId": "coventry-building-society-arena",
@@ -3679,7 +3679,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-175",
@@ -3689,8 +3689,8 @@
         "matchday": 18,
         "homeTeam": "Crystal Palace",
         "awayTeam": "Bournemouth",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 0,
+        "awayScore": 2,
         "venue": "Selhurst Park",
         "stadium": "Selhurst Park",
         "stadiumId": "selhurst-park",
@@ -3700,7 +3700,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-176",
@@ -3710,8 +3710,8 @@
         "matchday": 18,
         "homeTeam": "Fulham",
         "awayTeam": "Arsenal",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 2,
         "venue": "Craven Cottage",
         "stadium": "Craven Cottage",
         "stadiumId": "london-craven-cottage",
@@ -3721,7 +3721,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-177",
@@ -3731,8 +3731,8 @@
         "matchday": 18,
         "homeTeam": "Manchester United",
         "awayTeam": "Sunderland",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 0,
         "venue": "Old Trafford",
         "stadium": "Old Trafford",
         "stadiumId": "manchester-old-trafford",
@@ -3742,7 +3742,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-178",
@@ -3752,8 +3752,8 @@
         "matchday": 18,
         "homeTeam": "Newcastle United",
         "awayTeam": "Nottingham Forest",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 2,
         "venue": "St James’ Park",
         "stadium": "St James’ Park",
         "stadiumId": "newcastle-st-james-park",
@@ -3763,7 +3763,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-179",
@@ -3773,8 +3773,8 @@
         "matchday": 18,
         "homeTeam": "Aston Villa",
         "awayTeam": "Liverpool",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 2,
+        "awayScore": 5,
         "venue": "Villa Park",
         "stadium": "Villa Park",
         "stadiumId": "birmingham-villa-park",
@@ -3784,7 +3784,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-180",
@@ -3794,8 +3794,8 @@
         "matchday": 18,
         "homeTeam": "Ipswich Town",
         "awayTeam": "Chelsea",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 0,
+        "awayScore": 4,
         "venue": "Portman Road",
         "stadium": "Portman Road",
         "stadiumId": "ipswich-portman-road",
@@ -3805,7 +3805,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-181",
