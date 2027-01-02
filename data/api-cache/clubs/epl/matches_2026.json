@@ -1,5 +1,5 @@
 {
-  "savedAt": 1798861556949,
+  "savedAt": 1798911363914,
   "data": {
     "season": 2026,
     "count": 380,
@@ -3815,8 +3815,8 @@
         "matchday": 19,
         "homeTeam": "Leeds United",
         "awayTeam": "Everton",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 3,
+        "awayScore": 1,
         "venue": "Elland Road",
         "stadium": "Elland Road",
         "stadiumId": "elland-road",
@@ -3826,7 +3826,7 @@
         "htHomeScore": null,
         "htAwayScore": null,
         "stageNormalized": null,
-        "status": "scheduled"
+        "status": "finished"
       },
       {
         "id": "premierleague-2026-182",
